@@ -16,6 +16,6 @@
 ## Inaktive Mitglieder
 
 | Name | Wachführer | Bootsführer | Einsatztaucher | Gerätetaucher | SAN | Versorgung | Wasserretter | Entfernt | 
-|:----|:----|:----|:----|:----|:----|:----|
+|:----|:----|:----|:----|:----|:----|:----|:----|:----|
 | Max F |  x | x |  | x | x |  | x | x | 
 | Christin F |  | x |  |  |  | x | x | x | 
