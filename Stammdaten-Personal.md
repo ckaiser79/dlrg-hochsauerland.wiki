@@ -3,7 +3,7 @@
 * x - ja
 
 | Name | Wachführer | Bootsführer | Einsatztaucher | Gerätetaucher | SAN | Versorgung | Wasserretter | Entfernt | 
-|:---|:---|:---|:---|:---|:---|:---|
+|:----|:----|:----|:----|:----|:----|:----|
 | Carsten Sch |  | x |  |  | x |  | x |  | 
 | Christian K | x | x |  |  | x |  |  |  | 
 | Fabian K |  |  |  |  | x |  | x |  | 
@@ -16,6 +16,6 @@
 ## Inaktive Mitglieder
 
 | Name | Wachführer | Bootsführer | Einsatztaucher | Gerätetaucher | SAN | Versorgung | Wasserretter | Entfernt | 
-|:---|:---|:---|:---|:---|:---|:---|
+|:----|:----|:----|:----|:----|:----|:----|
 | Max F |  x | x |  | x | x |  | x | x | 
 | Christin F |  | x |  |  |  | x | x | x | 
